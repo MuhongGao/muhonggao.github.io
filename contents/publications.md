@@ -2,7 +2,7 @@
 
 - <strong>M. Gao</strong>, and Q. Li (2026). A Family of Chatterjee's Correlation Coefficients and Their Properties. <strong>Statistica Sinica</strong> (Accepted). [[arXiv]](https://arxiv.org/abs/2403.17670)
 
-- <strong>M. Gao</strong>, and C. Zhang (2026). A Multi-lag Generative Model and Inference for Long-term Dependencies in Temporal Point Processes. <strong>Electric Journal of Statistics</strong> (Accepted).
+- <strong>M. Gao</strong>, and C. Zhang (2026). A Multi-lag Generative Model and Inference for Long-term Dependencies in Temporal Point Processes. <strong>Electric Journal of Statistics</strong>, 20, 5669-5704.
 
 - S. Jia, <strong>M. Gao* </strong>, and X. Chen (2026). Jump Detection with Dependent Wild Bootstrap. <strong>Journal of Nonparametric Statistics</strong>, 38(3), 876-894. 
 
