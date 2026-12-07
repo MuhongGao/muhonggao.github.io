@@ -15,6 +15,6 @@ Assistant professor, School of Statistics, <strong>University of International B
 
 
 #### Research Interests
-Statistical learning, Correlation analysis, Change point detection, Information theory, Bioinformatics.
+Statistical learning, Dependence measure, Change point detection, Bioinformatics.
 
 
